@@ -4,6 +4,8 @@
 
 USE AT YOU OWN WILL
 
+## Backup of config
+
 ## What has been changed
 
 ## Printer configuration
