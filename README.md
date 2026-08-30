@@ -1,17 +1,5 @@
-# Snapmaker U1 optimized configuration
+# Snapmaker U1 information
 
-## Disclamer
+Mods[mods.md]
 
-USE AT YOU OWN WILL
-
-## Backup of config
-
-## What has been changed
-
-## Printer configuration
-
-### printer.cfg
-
-## Slicer configuration
-
-
+Optimization[optimization.md]
